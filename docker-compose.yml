@@ -1,0 +1,7 @@
+services:
+  fastapi-course-records:
+    build: .
+    container_name: fastapi-course-records
+    ports:
+      - "80:8000"
+    restart: always

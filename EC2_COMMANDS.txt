@@ -1,0 +1,10 @@
+# EC2에서 순서대로 실행
+
+git clone https://github.com/0verzero/fastapi_course_records_docker.git
+cd fastapi_course_records_docker
+
+docker compose up -d --build
+
+docker ps
+
+curl http://localhost/courses
